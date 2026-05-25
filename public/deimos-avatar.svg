@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Deimos emblem</title>
+  <rect width="128" height="128" rx="28" fill="#101c2c" />
+  <circle cx="38" cy="46" r="10" fill="#f8fafc" />
+  <circle cx="90" cy="46" r="10" fill="#f8fafc" />
+  <path d="M26 36 q24 -26 38 0" stroke="#f59e0b" stroke-width="8" fill="none" stroke-linecap="round" />
+  <path d="M30 78 q22 28 68 0" stroke="#f8fafc" stroke-width="10" fill="none" stroke-linecap="round" />
+  <path d="M18 102 q40 12 92 0" stroke="#f59e0b" stroke-width="8" fill="none" stroke-linecap="round" />
+  <path d="M52 28 l10 -12 l10 12" stroke="#f8fafc" stroke-width="6" fill="none" stroke-linecap="round" />
+  <path d="M68 28 l10 -12 l10 12" stroke="#f8fafc" stroke-width="6" fill="none" stroke-linecap="round" />
+</svg>
